@@ -1,0 +1,12 @@
+[project]
+name = "logshape"
+version = "0.1.0"
+description = "LogShape - 로그 에러 패턴 클러스터링 요약기"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+logshape = "logshape.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

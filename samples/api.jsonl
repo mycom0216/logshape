@@ -1,0 +1,283 @@
+{"ts": "2026-12-01T20:30:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:30:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 25}
+{"ts": "2026-12-01T20:30:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 23}
+{"ts": "2026-12-01T20:30:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 61}
+{"ts": "2026-12-01T20:30:15Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.2.62"}
+{"ts": "2026-12-01T20:30:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 51}
+{"ts": "2026-12-01T20:30:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 77}
+{"ts": "2026-12-01T20:30:25Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.3.175"}
+{"ts": "2026-12-01T20:30:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 62}
+{"ts": "2026-12-01T20:30:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 52}
+{"ts": "2026-12-01T20:30:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 14}
+{"ts": "2026-12-01T20:30:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 72}
+{"ts": "2026-12-01T20:30:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:30:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 36}
+{"ts": "2026-12-01T20:31:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 8}
+{"ts": "2026-12-01T20:31:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 68}
+{"ts": "2026-12-01T20:31:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 76}
+{"ts": "2026-12-01T20:31:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 38}
+{"ts": "2026-12-01T20:31:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 32}
+{"ts": "2026-12-01T20:31:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 41}
+{"ts": "2026-12-01T20:31:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 67}
+{"ts": "2026-12-01T20:31:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 22}
+{"ts": "2026-12-01T20:31:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 62}
+{"ts": "2026-12-01T20:31:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 61}
+{"ts": "2026-12-01T20:31:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:31:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 13}
+{"ts": "2026-12-01T20:32:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 42}
+{"ts": "2026-12-01T20:32:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 25}
+{"ts": "2026-12-01T20:32:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 27}
+{"ts": "2026-12-01T20:32:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:32:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 30}
+{"ts": "2026-12-01T20:32:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 35}
+{"ts": "2026-12-01T20:32:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 8}
+{"ts": "2026-12-01T20:32:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 78}
+{"ts": "2026-12-01T20:32:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:32:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 16}
+{"ts": "2026-12-01T20:32:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 55}
+{"ts": "2026-12-01T20:32:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 66}
+{"ts": "2026-12-01T20:33:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 57}
+{"ts": "2026-12-01T20:33:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 14}
+{"ts": "2026-12-01T20:33:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:33:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 62}
+{"ts": "2026-12-01T20:33:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 71}
+{"ts": "2026-12-01T20:33:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:33:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 28}
+{"ts": "2026-12-01T20:33:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 21}
+{"ts": "2026-12-01T20:33:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 12}
+{"ts": "2026-12-01T20:33:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 71}
+{"ts": "2026-12-01T20:33:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 26}
+{"ts": "2026-12-01T20:33:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 33}
+{"ts": "2026-12-01T20:34:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 71}
+{"ts": "2026-12-01T20:34:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 15}
+{"ts": "2026-12-01T20:34:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:34:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 43}
+{"ts": "2026-12-01T20:34:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 16}
+{"ts": "2026-12-01T20:34:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 26}
+{"ts": "2026-12-01T20:34:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 79}
+{"ts": "2026-12-01T20:34:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 48}
+{"ts": "2026-12-01T20:34:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 77}
+{"ts": "2026-12-01T20:34:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 8}
+{"ts": "2026-12-01T20:34:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 78}
+{"ts": "2026-12-01T20:34:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 31}
+{"ts": "2026-12-01T20:35:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 58}
+{"ts": "2026-12-01T20:35:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 8}
+{"ts": "2026-12-01T20:35:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 74}
+{"ts": "2026-12-01T20:35:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 43}
+{"ts": "2026-12-01T20:35:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:35:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 14}
+{"ts": "2026-12-01T20:35:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 25}
+{"ts": "2026-12-01T20:35:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 66}
+{"ts": "2026-12-01T20:35:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 48}
+{"ts": "2026-12-01T20:35:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:35:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:35:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 49}
+{"ts": "2026-12-01T20:36:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 21}
+{"ts": "2026-12-01T20:36:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:36:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:36:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 20}
+{"ts": "2026-12-01T20:36:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 36}
+{"ts": "2026-12-01T20:36:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 11}
+{"ts": "2026-12-01T20:36:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 54}
+{"ts": "2026-12-01T20:36:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 58}
+{"ts": "2026-12-01T20:36:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 25}
+{"ts": "2026-12-01T20:36:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 78}
+{"ts": "2026-12-01T20:36:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 29}
+{"ts": "2026-12-01T20:36:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 68}
+{"ts": "2026-12-01T20:37:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 64}
+{"ts": "2026-12-01T20:37:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 44}
+{"ts": "2026-12-01T20:37:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 16}
+{"ts": "2026-12-01T20:37:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 69}
+{"ts": "2026-12-01T20:37:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 35}
+{"ts": "2026-12-01T20:37:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 50}
+{"ts": "2026-12-01T20:37:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 41}
+{"ts": "2026-12-01T20:37:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 65}
+{"ts": "2026-12-01T20:37:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 6}
+{"ts": "2026-12-01T20:37:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 60}
+{"ts": "2026-12-01T20:37:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 38}
+{"ts": "2026-12-01T20:37:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:38:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:38:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 76}
+{"ts": "2026-12-01T20:38:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:38:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 54}
+{"ts": "2026-12-01T20:38:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:38:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 20}
+{"ts": "2026-12-01T20:38:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 17}
+{"ts": "2026-12-01T20:38:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 48}
+{"ts": "2026-12-01T20:38:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 51}
+{"ts": "2026-12-01T20:38:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 30}
+{"ts": "2026-12-01T20:38:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:38:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 10}
+{"ts": "2026-12-01T20:38:55Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.6.207"}
+{"ts": "2026-12-01T20:39:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 65}
+{"ts": "2026-12-01T20:39:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 24}
+{"ts": "2026-12-01T20:39:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:39:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:39:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 43}
+{"ts": "2026-12-01T20:39:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 69}
+{"ts": "2026-12-01T20:39:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 73}
+{"ts": "2026-12-01T20:39:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 77}
+{"ts": "2026-12-01T20:39:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 7}
+{"ts": "2026-12-01T20:39:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 19}
+{"ts": "2026-12-01T20:39:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 79}
+{"ts": "2026-12-01T20:39:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 8}
+{"ts": "2026-12-01T20:40:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 38}
+{"time": 1796157600738, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/152"}
+{"ts": "2026-12-01T20:40:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 79}
+{"time": 1796157605151, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/941"}
+{"time": 1796157605697, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/348"}
+{"ts": "2026-12-01T20:40:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 9}
+{"time": 1796157610195, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/119"}
+{"ts": "2026-12-01T20:40:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 61}
+{"time": 1796157615422, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/807"}
+{"ts": "2026-12-01T20:40:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 31}
+{"time": 1796157620893, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/968"}
+{"time": 1796157620753, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/844"}
+{"ts": "2026-12-01T20:40:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 12}
+{"time": 1796157625574, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/432"}
+{"ts": "2026-12-01T20:40:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 66}
+{"time": 1796157630979, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/277"}
+{"time": 1796157630470, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/645"}
+{"ts": "2026-12-01T20:40:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 48}
+{"time": 1796157635624, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/595"}
+{"time": 1796157635196, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/352"}
+{"ts": "2026-12-01T20:40:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 40}
+{"time": 1796157640964, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/404"}
+{"ts": "2026-12-01T20:40:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 41}
+{"time": 1796157645324, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/591"}
+{"time": 1796157645357, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/673"}
+{"ts": "2026-12-01T20:40:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 40}
+{"time": 1796157650917, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/504"}
+{"time": 1796157650838, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/453"}
+{"ts": "2026-12-01T20:40:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 23}
+{"time": 1796157655978, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/831"}
+{"time": 1796157655080, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/454"}
+{"ts": "2026-12-01T20:41:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 61}
+{"time": 1796157660219, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/306"}
+{"time": 1796157660847, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/651"}
+{"ts": "2026-12-01T20:41:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 39}
+{"time": 1796157665140, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/211"}
+{"time": 1796157665630, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/858"}
+{"ts": "2026-12-01T20:41:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 80}
+{"time": 1796157670685, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/643"}
+{"ts": "2026-12-01T20:41:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 33}
+{"time": 1796157675102, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/523"}
+{"ts": "2026-12-01T20:41:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 47}
+{"time": 1796157680697, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/889"}
+{"ts": "2026-12-01T20:41:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 22}
+{"ts": "2026-12-01T20:41:25Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.9.239"}
+{"time": 1796157685416, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/768"}
+{"ts": "2026-12-01T20:41:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 65}
+{"time": 1796157690774, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/394"}
+{"ts": "2026-12-01T20:41:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 46}
+{"time": 1796157695929, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/887"}
+{"ts": "2026-12-01T20:41:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 16}
+{"time": 1796157700547, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/856"}
+{"ts": "2026-12-01T20:41:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 9}
+{"time": 1796157705427, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/957"}
+{"ts": "2026-12-01T20:41:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 27}
+{"time": 1796157710856, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/506"}
+{"ts": "2026-12-01T20:41:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 68}
+{"time": 1796157715897, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/138"}
+{"time": 1796157715009, "level": "ERROR", "msg": "upstream returned 502", "error": "bad gateway from http://inventory.internal/v1/stock/405"}
+{"ts": "2026-12-01T20:42:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 77}
+{"ts": "2026-12-01T20:42:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 47}
+{"ts": "2026-12-01T20:42:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 74}
+{"ts": "2026-12-01T20:42:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 22}
+{"ts": "2026-12-01T20:42:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 64}
+{"ts": "2026-12-01T20:42:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 19}
+{"ts": "2026-12-01T20:42:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 63}
+{"ts": "2026-12-01T20:42:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 28}
+{"ts": "2026-12-01T20:42:35Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.6.204"}
+{"ts": "2026-12-01T20:42:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 42}
+{"ts": "2026-12-01T20:42:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 29}
+{"ts": "2026-12-01T20:42:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:42:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:43:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 56}
+{"ts": "2026-12-01T20:43:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 28}
+{"ts": "2026-12-01T20:43:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 66}
+{"ts": "2026-12-01T20:43:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 36}
+{"ts": "2026-12-01T20:43:15Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.7.62"}
+{"ts": "2026-12-01T20:43:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 62}
+{"ts": "2026-12-01T20:43:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 47}
+{"ts": "2026-12-01T20:43:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 78}
+{"ts": "2026-12-01T20:43:30Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.6.179"}
+{"ts": "2026-12-01T20:43:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 35}
+{"ts": "2026-12-01T20:43:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 20}
+{"ts": "2026-12-01T20:43:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 25}
+{"ts": "2026-12-01T20:43:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 69}
+{"ts": "2026-12-01T20:43:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 44}
+{"ts": "2026-12-01T20:44:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 42}
+{"ts": "2026-12-01T20:44:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 33}
+{"ts": "2026-12-01T20:44:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 22}
+{"ts": "2026-12-01T20:44:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 63}
+{"ts": "2026-12-01T20:44:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 52}
+{"ts": "2026-12-01T20:44:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:44:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 73}
+{"ts": "2026-12-01T20:44:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 32}
+{"ts": "2026-12-01T20:44:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 15}
+{"ts": "2026-12-01T20:44:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 72}
+{"ts": "2026-12-01T20:44:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 14}
+{"ts": "2026-12-01T20:44:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 19}
+{"ts": "2026-12-01T20:45:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 75}
+{"ts": "2026-12-01T20:45:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 30}
+{"ts": "2026-12-01T20:45:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 24}
+{"ts": "2026-12-01T20:45:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 71}
+{"ts": "2026-12-01T20:45:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 31}
+{"ts": "2026-12-01T20:45:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 67}
+{"ts": "2026-12-01T20:45:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:45:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 12}
+{"ts": "2026-12-01T20:45:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 70}
+{"ts": "2026-12-01T20:45:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 77}
+{"ts": "2026-12-01T20:45:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 64}
+{"ts": "2026-12-01T20:45:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 44}
+{"ts": "2026-12-01T20:46:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 55}
+{"ts": "2026-12-01T20:46:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 5}
+{"ts": "2026-12-01T20:46:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 79}
+{"ts": "2026-12-01T20:46:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 59}
+{"ts": "2026-12-01T20:46:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 13}
+{"ts": "2026-12-01T20:46:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 12}
+{"ts": "2026-12-01T20:46:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 13}
+{"ts": "2026-12-01T20:46:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 65}
+{"ts": "2026-12-01T20:46:35Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.7.48"}
+{"ts": "2026-12-01T20:46:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 22}
+{"ts": "2026-12-01T20:46:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 58}
+{"ts": "2026-12-01T20:46:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 53}
+{"ts": "2026-12-01T20:46:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 53}
+{"ts": "2026-12-01T20:47:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 74}
+{"ts": "2026-12-01T20:47:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 49}
+{"ts": "2026-12-01T20:47:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 73}
+{"ts": "2026-12-01T20:47:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 21}
+{"ts": "2026-12-01T20:47:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 33}
+{"ts": "2026-12-01T20:47:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 7}
+{"ts": "2026-12-01T20:47:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 64}
+{"ts": "2026-12-01T20:47:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 74}
+{"ts": "2026-12-01T20:47:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 53}
+{"ts": "2026-12-01T20:47:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 36}
+{"ts": "2026-12-01T20:47:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 24}
+{"ts": "2026-12-01T20:47:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 19}
+{"ts": "2026-12-01T20:47:55Z", "level": "error", "msg": "upstream 429 rate limited client=10.0.7.159"}
+{"ts": "2026-12-01T20:48:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 7}
+{"ts": "2026-12-01T20:48:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 13}
+{"ts": "2026-12-01T20:48:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 9}
+{"ts": "2026-12-01T20:48:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 11}
+{"ts": "2026-12-01T20:48:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 10}
+{"ts": "2026-12-01T20:48:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 34}
+{"ts": "2026-12-01T20:48:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 12}
+{"ts": "2026-12-01T20:48:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 42}
+{"ts": "2026-12-01T20:48:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 78}
+{"ts": "2026-12-01T20:48:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 46}
+{"ts": "2026-12-01T20:48:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 23}
+{"ts": "2026-12-01T20:48:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 71}
+{"ts": "2026-12-01T20:49:00Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 43}
+{"ts": "2026-12-01T20:49:05Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 76}
+{"ts": "2026-12-01T20:49:10Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 27}
+{"ts": "2026-12-01T20:49:15Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 59}
+{"ts": "2026-12-01T20:49:20Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 11}
+{"ts": "2026-12-01T20:49:25Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 53}
+{"ts": "2026-12-01T20:49:30Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 45}
+{"ts": "2026-12-01T20:49:35Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 57}
+{"ts": "2026-12-01T20:49:40Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 53}
+{"ts": "2026-12-01T20:49:45Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 73}
+{"ts": "2026-12-01T20:49:50Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 33}
+{"ts": "2026-12-01T20:49:55Z", "level": "info", "msg": "request handled", "route": "/v1/items", "ms": 23}

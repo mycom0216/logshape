@@ -1,0 +1,71 @@
+[2026-12-02 03:00:00] [INFO] batch heartbeat seq=0
+[2026-12-02 03:00:11] [INFO] batch heartbeat seq=11
+[2026-12-02 03:00:22] [INFO] batch heartbeat seq=22
+[2026-12-02 03:00:33] [INFO] batch heartbeat seq=33
+[2026-12-02 03:00:44] [INFO] batch heartbeat seq=44
+[2026-12-02 03:00:55] [INFO] batch heartbeat seq=55
+[2026-12-02 03:01:06] [INFO] batch heartbeat seq=66
+[2026-12-02 03:01:17] [INFO] batch heartbeat seq=77
+[2026-12-02 03:01:28] [INFO] batch heartbeat seq=88
+2026-12-02T03:01:28+09:00 ERROR failed to read file C:\data\import\batch_13.csv
+[2026-12-02 03:01:39] [INFO] batch heartbeat seq=99
+[2026-12-02 03:01:39] [WARNING] disk usage 93% on /var/lib/data
+[2026-12-02 03:01:50] [INFO] batch heartbeat seq=110
+[2026-12-02 03:02:01] [INFO] batch heartbeat seq=121
+[2026-12-02 03:02:12] [INFO] batch heartbeat seq=132
+[2026-12-02 03:02:23] [INFO] batch heartbeat seq=143
+[2026-12-02 03:02:34] [INFO] batch heartbeat seq=154
+[2026-12-02 03:02:45] [INFO] batch heartbeat seq=165
+[2026-12-02 03:02:56] [INFO] batch heartbeat seq=176
+[2026-12-02 03:03:07] [INFO] batch heartbeat seq=187
+[2026-12-02 03:03:18] [INFO] batch heartbeat seq=198
+[2026-12-02 03:03:29] [INFO] batch heartbeat seq=209
+[2026-12-02 03:03:40] [INFO] batch heartbeat seq=220
+[2026-12-02 03:03:51] [INFO] batch heartbeat seq=231
+[2026-12-02 03:04:02] [INFO] batch heartbeat seq=242
+[2026-12-02 03:04:13] [INFO] batch heartbeat seq=253
+[2026-12-02 03:04:24] [INFO] batch heartbeat seq=264
+[2026-12-02 03:04:35] [INFO] batch heartbeat seq=275
+[2026-12-02 03:04:35] [WARNING] disk usage 81% on /var/lib/data
+[2026-12-02 03:04:46] [INFO] batch heartbeat seq=286
+2026-12-02T03:04:46+09:00 ERROR failed to read file C:\data\import\batch_1.csv
+[2026-12-02 03:04:57] [INFO] batch heartbeat seq=297
+[2026-12-02 03:05:08] [INFO] batch heartbeat seq=308
+[2026-12-02 03:05:08] [WARNING] disk usage 89% on /var/lib/data
+[2026-12-02 03:05:19] [INFO] batch heartbeat seq=319
+[2026-12-02 03:05:30] [INFO] batch heartbeat seq=330
+2026-12-02T03:05:30+09:00 ERROR failed to read file C:\data\import\batch_35.csv
+[2026-12-02 03:05:41] [INFO] batch heartbeat seq=341
+[2026-12-02 03:05:41] [WARNING] disk usage 89% on /var/lib/data
+[2026-12-02 03:05:52] [INFO] batch heartbeat seq=352
+[2026-12-02 03:06:03] [INFO] batch heartbeat seq=363
+[2026-12-02 03:06:14] [INFO] batch heartbeat seq=374
+[2026-12-02 03:06:25] [INFO] batch heartbeat seq=385
+[2026-12-02 03:06:36] [INFO] batch heartbeat seq=396
+2026-12-02T03:06:36+09:00 ERROR failed to read file C:\data\import\batch_26.csv
+[2026-12-02 03:06:47] [INFO] batch heartbeat seq=407
+[2026-12-02 03:06:58] [INFO] batch heartbeat seq=418
+[2026-12-02 03:07:09] [INFO] batch heartbeat seq=429
+2026-12-02T03:07:09+09:00 ERROR failed to read file C:\data\import\batch_26.csv
+[2026-12-02 03:07:20] [INFO] batch heartbeat seq=440
+2026-12-02T03:07:20+09:00 ERROR failed to read file C:\data\import\batch_1.csv
+[2026-12-02 03:07:31] [INFO] batch heartbeat seq=451
+[2026-12-02 03:07:31] [WARNING] disk usage 94% on /var/lib/data
+[2026-12-02 03:07:42] [INFO] batch heartbeat seq=462
+[2026-12-02 03:07:53] [INFO] batch heartbeat seq=473
+2026-12-02T03:07:53+09:00 ERROR failed to read file C:\data\import\batch_14.csv
+[2026-12-02 03:08:04] [INFO] batch heartbeat seq=484
+[2026-12-02 03:08:15] [INFO] batch heartbeat seq=495
+[2026-12-02 03:08:26] [INFO] batch heartbeat seq=506
+[2026-12-02 03:08:37] [INFO] batch heartbeat seq=517
+2026-12-02T03:08:37+09:00 ERROR failed to read file C:\data\import\batch_14.csv
+[2026-12-02 03:08:48] [INFO] batch heartbeat seq=528
+[2026-12-02 03:08:59] [INFO] batch heartbeat seq=539
+[2026-12-02 03:08:59] [WARNING] disk usage 83% on /var/lib/data
+[2026-12-02 03:09:10] [INFO] batch heartbeat seq=550
+[2026-12-02 03:09:21] [INFO] batch heartbeat seq=561
+[2026-12-02 03:09:32] [INFO] batch heartbeat seq=572
+2026-12-02T03:09:32+09:00 ERROR failed to read file C:\data\import\batch_23.csv
+[2026-12-02 03:09:43] [INFO] batch heartbeat seq=583
+[2026-12-02 03:09:54] [INFO] batch heartbeat seq=594
+this line is garbage and should be skipped

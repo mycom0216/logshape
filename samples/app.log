@@ -1,0 +1,345 @@
+2026-12-01 10:00:00,654 INFO  order-service request ok path=/api/orders/2824 took=11ms
+2026-12-01 10:00:07,104 INFO  order-service request ok path=/api/orders/9935 took=19ms
+2026-12-01 10:00:14,238 INFO  order-service request ok path=/api/orders/9279 took=85ms
+2026-12-01 10:00:14,238 WARN  slow query took 1307ms
+2026-12-01 10:00:21,429 INFO  order-service request ok path=/api/orders/4611 took=65ms
+2026-12-01 10:00:21,429 ERROR NullPointerException at OrderMapper.map line 45
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:00:28,714 INFO  order-service request ok path=/api/orders/7924 took=51ms
+2026-12-01 10:00:35,104 INFO  order-service request ok path=/api/orders/2519 took=56ms
+2026-12-01 10:00:42,826 INFO  order-service request ok path=/api/orders/1711 took=66ms
+2026-12-01 10:00:49,565 INFO  order-service request ok path=/api/orders/5803 took=88ms
+2026-12-01 10:00:56,721 INFO  order-service request ok path=/api/orders/2139 took=13ms
+2026-12-01 10:01:03,875 INFO  order-service request ok path=/api/orders/4814 took=20ms
+2026-12-01 10:01:10,166 INFO  order-service request ok path=/api/orders/7065 took=53ms
+2026-12-01 10:01:17,663 INFO  order-service request ok path=/api/orders/2169 took=85ms
+2026-12-01 10:01:24,473 INFO  order-service request ok path=/api/orders/7216 took=42ms
+2026-12-01 10:01:31,701 INFO  order-service request ok path=/api/orders/6313 took=15ms
+2026-12-01 10:01:38,274 INFO  order-service request ok path=/api/orders/2084 took=35ms
+2026-12-01 10:01:45,217 INFO  order-service request ok path=/api/orders/9179 took=58ms
+2026-12-01 10:01:52,142 INFO  order-service request ok path=/api/orders/5040 took=79ms
+2026-12-01 10:01:59,597 INFO  order-service request ok path=/api/orders/7543 took=54ms
+2026-12-01 10:02:06,093 INFO  order-service request ok path=/api/orders/1771 took=22ms
+2026-12-01 10:02:13,610 INFO  order-service request ok path=/api/orders/2040 took=57ms
+2026-12-01 10:02:20,994 INFO  order-service request ok path=/api/orders/1188 took=22ms
+2026-12-01 10:02:27,656 INFO  order-service request ok path=/api/orders/6573 took=22ms
+2026-12-01 10:02:27,656 ERROR NullPointerException at OrderMapper.map line 48
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:02:34,995 INFO  order-service request ok path=/api/orders/9201 took=30ms
+2026-12-01 10:02:41,861 INFO  order-service request ok path=/api/orders/9317 took=85ms
+2026-12-01 10:02:48,976 INFO  order-service request ok path=/api/orders/9689 took=8ms
+2026-12-01 10:02:55,371 INFO  order-service request ok path=/api/orders/6038 took=38ms
+2026-12-01 10:03:02,087 INFO  order-service request ok path=/api/orders/8962 took=16ms
+2026-12-01 10:03:09,675 INFO  order-service request ok path=/api/orders/8787 took=78ms
+2026-12-01 10:03:16,987 INFO  order-service request ok path=/api/orders/4470 took=77ms
+2026-12-01 10:03:23,408 INFO  order-service request ok path=/api/orders/7118 took=64ms
+2026-12-01 10:03:30,065 INFO  order-service request ok path=/api/orders/6539 took=10ms
+2026-12-01 10:03:37,072 INFO  order-service request ok path=/api/orders/1964 took=37ms
+2026-12-01 10:03:44,526 INFO  order-service request ok path=/api/orders/4899 took=43ms
+2026-12-01 10:03:51,957 INFO  order-service request ok path=/api/orders/8744 took=39ms
+2026-12-01 10:03:58,099 INFO  order-service request ok path=/api/orders/8062 took=53ms
+2026-12-01 10:04:05,689 INFO  order-service request ok path=/api/orders/2612 took=15ms
+2026-12-01 10:04:12,254 INFO  order-service request ok path=/api/orders/4139 took=32ms
+2026-12-01 10:04:19,473 INFO  order-service request ok path=/api/orders/5092 took=17ms
+2026-12-01 10:04:26,051 INFO  order-service request ok path=/api/orders/9856 took=9ms
+2026-12-01 10:04:33,170 INFO  order-service request ok path=/api/orders/7658 took=70ms
+2026-12-01 10:04:40,168 INFO  order-service request ok path=/api/orders/7209 took=8ms
+2026-12-01 10:04:47,465 INFO  order-service request ok path=/api/orders/5673 took=62ms
+2026-12-01 10:04:54,677 INFO  order-service request ok path=/api/orders/8973 took=27ms
+2026-12-01 10:05:01,753 INFO  order-service request ok path=/api/orders/9883 took=15ms
+2026-12-01 10:05:08,514 INFO  order-service request ok path=/api/orders/9701 took=28ms
+2026-12-01 10:05:15,070 INFO  order-service request ok path=/api/orders/2113 took=38ms
+2026-12-01 10:05:22,592 INFO  order-service request ok path=/api/orders/1651 took=87ms
+2026-12-01 10:05:29,323 INFO  order-service request ok path=/api/orders/5272 took=34ms
+2026-12-01 10:05:36,134 INFO  order-service request ok path=/api/orders/5915 took=66ms
+2026-12-01 10:05:43,469 INFO  order-service request ok path=/api/orders/2638 took=17ms
+2026-12-01 10:05:50,357 INFO  order-service request ok path=/api/orders/2127 took=39ms
+2026-12-01 10:05:57,720 INFO  order-service request ok path=/api/orders/5956 took=86ms
+2026-12-01 10:06:04,683 INFO  order-service request ok path=/api/orders/5905 took=21ms
+2026-12-01 10:06:11,109 INFO  order-service request ok path=/api/orders/3546 took=42ms
+2026-12-01 10:06:18,703 INFO  order-service request ok path=/api/orders/5325 took=72ms
+2026-12-01 10:06:25,094 INFO  order-service request ok path=/api/orders/7939 took=43ms
+2026-12-01 10:06:25,094 WARN  slow query took 1583ms
+2026-12-01 10:06:32,268 INFO  order-service request ok path=/api/orders/3647 took=64ms
+2026-12-01 10:06:32,268 ERROR NullPointerException at OrderMapper.map line 42
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:06:39,967 INFO  order-service request ok path=/api/orders/3442 took=77ms
+2026-12-01 10:06:39,967 WARN  slow query took 1656ms
+2026-12-01 10:06:46,130 INFO  order-service request ok path=/api/orders/1685 took=47ms
+2026-12-01 10:06:53,040 INFO  order-service request ok path=/api/orders/6862 took=34ms
+2026-12-01 10:07:00,573 INFO  order-service request ok path=/api/orders/7658 took=87ms
+2026-12-01 10:07:07,166 INFO  order-service request ok path=/api/orders/3900 took=60ms
+2026-12-01 10:07:07,166 WARN  slow query took 2408ms
+2026-12-01 10:07:14,421 INFO  order-service request ok path=/api/orders/5065 took=42ms
+2026-12-01 10:07:21,039 INFO  order-service request ok path=/api/orders/8711 took=36ms
+2026-12-01 10:07:28,840 INFO  order-service request ok path=/api/orders/4728 took=36ms
+2026-12-01 10:07:28,840 WARN  slow query took 1295ms
+2026-12-01 10:07:35,071 INFO  order-service request ok path=/api/orders/5573 took=52ms
+2026-12-01 10:07:42,549 INFO  order-service request ok path=/api/orders/6425 took=11ms
+2026-12-01 10:07:49,985 INFO  order-service request ok path=/api/orders/5349 took=12ms
+2026-12-01 10:07:56,321 INFO  order-service request ok path=/api/orders/8149 took=85ms
+2026-12-01 10:08:03,194 INFO  order-service request ok path=/api/orders/5173 took=13ms
+2026-12-01 10:08:03,194 ERROR Payment declined for order 80575 user=bdf070aa-f0b5-456b-b82c-9074afd5dea5
+2026-12-01 10:08:10,201 INFO  order-service request ok path=/api/orders/6967 took=63ms
+2026-12-01 10:08:17,321 INFO  order-service request ok path=/api/orders/3041 took=46ms
+2026-12-01 10:08:24,713 INFO  order-service request ok path=/api/orders/5844 took=78ms
+2026-12-01 10:08:31,693 INFO  order-service request ok path=/api/orders/3851 took=86ms
+2026-12-01 10:08:38,311 INFO  order-service request ok path=/api/orders/5700 took=34ms
+2026-12-01 10:08:45,476 INFO  order-service request ok path=/api/orders/8238 took=64ms
+2026-12-01 10:08:52,982 INFO  order-service request ok path=/api/orders/3780 took=18ms
+2026-12-01 10:08:59,095 INFO  order-service request ok path=/api/orders/4848 took=47ms
+2026-12-01 10:09:06,250 INFO  order-service request ok path=/api/orders/8784 took=86ms
+2026-12-01 10:09:13,644 INFO  order-service request ok path=/api/orders/4185 took=57ms
+2026-12-01 10:09:20,005 INFO  order-service request ok path=/api/orders/2746 took=62ms
+2026-12-01 10:09:27,475 INFO  order-service request ok path=/api/orders/1822 took=79ms
+2026-12-01 10:09:34,820 INFO  order-service request ok path=/api/orders/8612 took=75ms
+2026-12-01 10:09:41,912 INFO  order-service request ok path=/api/orders/8251 took=86ms
+2026-12-01 10:09:48,928 INFO  order-service request ok path=/api/orders/9976 took=65ms
+2026-12-01 10:09:55,265 INFO  order-service request ok path=/api/orders/5050 took=89ms
+2026-12-01 10:10:02,244 INFO  order-service request ok path=/api/orders/5499 took=64ms
+2026-12-01 10:10:09,327 INFO  order-service request ok path=/api/orders/9849 took=18ms
+2026-12-01 10:10:16,723 INFO  order-service request ok path=/api/orders/4505 took=16ms
+2026-12-01 10:10:23,063 INFO  order-service request ok path=/api/orders/4388 took=61ms
+2026-12-01 10:10:30,020 INFO  order-service request ok path=/api/orders/7232 took=69ms
+2026-12-01 10:10:30,020 WARN  slow query took 1620ms
+2026-12-01 10:10:37,913 INFO  order-service request ok path=/api/orders/7865 took=76ms
+2026-12-01 10:10:44,225 INFO  order-service request ok path=/api/orders/8999 took=36ms
+2026-12-01 10:10:51,684 INFO  order-service request ok path=/api/orders/7624 took=29ms
+2026-12-01 10:10:58,546 INFO  order-service request ok path=/api/orders/1441 took=58ms
+2026-12-01 10:11:05,438 INFO  order-service request ok path=/api/orders/3223 took=67ms
+2026-12-01 10:11:12,465 INFO  order-service request ok path=/api/orders/6355 took=51ms
+2026-12-01 10:11:19,851 INFO  order-service request ok path=/api/orders/7906 took=40ms
+2026-12-01 10:11:26,053 INFO  order-service request ok path=/api/orders/6733 took=36ms
+2026-12-01 10:11:33,772 INFO  order-service request ok path=/api/orders/1508 took=39ms
+2026-12-01 10:11:33,772 ERROR Payment declined for order 29973 user=ab61a7b1-793b-4c32-a050-04943d114802
+2026-12-01 10:11:40,970 INFO  order-service request ok path=/api/orders/4571 took=67ms
+2026-12-01 10:11:47,621 INFO  order-service request ok path=/api/orders/2876 took=28ms
+2026-12-01 10:11:54,319 INFO  order-service request ok path=/api/orders/7149 took=58ms
+2026-12-01 10:12:01,850 INFO  order-service request ok path=/api/orders/4978 took=21ms
+2026-12-01 10:12:01,850 ERROR DB connection timeout after 3000ms host=10.0.1.90:5432
+2026-12-01 10:12:01,850 ERROR DB connection timeout after 3000ms host=10.0.9.111:5432
+2026-12-01 10:12:01,850 ERROR DB connection timeout after 3000ms host=10.0.6.19:5432
+2026-12-01 10:12:08,518 INFO  order-service request ok path=/api/orders/6590 took=9ms
+2026-12-01 10:12:15,650 INFO  order-service request ok path=/api/orders/8532 took=27ms
+2026-12-01 10:12:15,650 ERROR DB connection timeout after 3000ms host=10.0.8.121:5432
+2026-12-01 10:12:15,650 ERROR DB connection timeout after 3000ms host=10.0.7.213:5432
+2026-12-01 10:12:15,650 ERROR DB connection timeout after 3000ms host=10.0.5.84:5432
+2026-12-01 10:12:22,872 INFO  order-service request ok path=/api/orders/5022 took=19ms
+2026-12-01 10:12:22,872 ERROR DB connection timeout after 3000ms host=10.0.7.88:5432
+2026-12-01 10:12:22,872 ERROR DB connection timeout after 3000ms host=10.0.1.128:5432
+2026-12-01 10:12:22,872 ERROR DB connection timeout after 3000ms host=10.0.6.48:5432
+2026-12-01 10:12:29,499 INFO  order-service request ok path=/api/orders/4475 took=53ms
+2026-12-01 10:12:29,499 ERROR DB connection timeout after 3000ms host=10.0.9.4:5432
+2026-12-01 10:12:29,499 ERROR DB connection timeout after 3000ms host=10.0.9.244:5432
+2026-12-01 10:12:36,195 INFO  order-service request ok path=/api/orders/2402 took=38ms
+2026-12-01 10:12:36,195 ERROR DB connection timeout after 3000ms host=10.0.8.116:5432
+2026-12-01 10:12:36,195 ERROR DB connection timeout after 3000ms host=10.0.1.25:5432
+2026-12-01 10:12:36,195 ERROR DB connection timeout after 3000ms host=10.0.5.58:5432
+2026-12-01 10:12:43,414 INFO  order-service request ok path=/api/orders/4986 took=47ms
+2026-12-01 10:12:43,414 ERROR DB connection timeout after 3000ms host=10.0.9.86:5432
+2026-12-01 10:12:43,414 ERROR DB connection timeout after 3000ms host=10.0.6.181:5432
+2026-12-01 10:12:43,414 ERROR DB connection timeout after 3000ms host=10.0.8.71:5432
+2026-12-01 10:12:50,313 INFO  order-service request ok path=/api/orders/5118 took=37ms
+2026-12-01 10:12:50,313 ERROR DB connection timeout after 3000ms host=10.0.3.51:5432
+2026-12-01 10:12:50,313 ERROR DB connection timeout after 3000ms host=10.0.4.191:5432
+2026-12-01 10:12:50,313 ERROR DB connection timeout after 3000ms host=10.0.8.72:5432
+2026-12-01 10:12:57,741 INFO  order-service request ok path=/api/orders/9595 took=84ms
+2026-12-01 10:12:57,741 ERROR DB connection timeout after 3000ms host=10.0.5.5:5432
+2026-12-01 10:13:04,725 INFO  order-service request ok path=/api/orders/9751 took=24ms
+2026-12-01 10:13:04,725 ERROR DB connection timeout after 3000ms host=10.0.8.28:5432
+2026-12-01 10:13:11,893 INFO  order-service request ok path=/api/orders/1200 took=81ms
+2026-12-01 10:13:18,258 INFO  order-service request ok path=/api/orders/8827 took=22ms
+2026-12-01 10:13:18,258 ERROR DB connection timeout after 3000ms host=10.0.3.40:5432
+2026-12-01 10:13:25,830 INFO  order-service request ok path=/api/orders/5978 took=18ms
+2026-12-01 10:13:25,830 ERROR DB connection timeout after 3000ms host=10.0.4.200:5432
+2026-12-01 10:13:25,830 ERROR DB connection timeout after 3000ms host=10.0.9.99:5432
+2026-12-01 10:13:25,830 ERROR DB connection timeout after 3000ms host=10.0.8.234:5432
+2026-12-01 10:13:32,453 INFO  order-service request ok path=/api/orders/5871 took=83ms
+2026-12-01 10:13:32,453 ERROR DB connection timeout after 3000ms host=10.0.2.244:5432
+2026-12-01 10:13:32,453 ERROR DB connection timeout after 3000ms host=10.0.4.162:5432
+2026-12-01 10:13:32,453 ERROR DB connection timeout after 3000ms host=10.0.4.69:5432
+2026-12-01 10:13:39,676 INFO  order-service request ok path=/api/orders/2330 took=28ms
+2026-12-01 10:13:39,676 ERROR DB connection timeout after 3000ms host=10.0.8.76:5432
+2026-12-01 10:13:39,676 ERROR DB connection timeout after 3000ms host=10.0.1.61:5432
+2026-12-01 10:13:39,676 ERROR DB connection timeout after 3000ms host=10.0.5.182:5432
+2026-12-01 10:13:46,289 INFO  order-service request ok path=/api/orders/8438 took=17ms
+2026-12-01 10:13:46,289 ERROR DB connection timeout after 3000ms host=10.0.4.110:5432
+2026-12-01 10:13:46,289 ERROR DB connection timeout after 3000ms host=10.0.2.141:5432
+2026-12-01 10:13:46,289 ERROR DB connection timeout after 3000ms host=10.0.4.167:5432
+2026-12-01 10:13:53,152 INFO  order-service request ok path=/api/orders/5352 took=26ms
+2026-12-01 10:13:53,152 ERROR DB connection timeout after 3000ms host=10.0.5.114:5432
+2026-12-01 10:13:53,152 ERROR DB connection timeout after 3000ms host=10.0.2.121:5432
+2026-12-01 10:13:53,152 ERROR DB connection timeout after 3000ms host=10.0.5.181:5432
+2026-12-01 10:14:00,412 INFO  order-service request ok path=/api/orders/5460 took=72ms
+2026-12-01 10:14:00,412 ERROR DB connection timeout after 3000ms host=10.0.6.156:5432
+2026-12-01 10:14:00,412 ERROR DB connection timeout after 3000ms host=10.0.5.8:5432
+2026-12-01 10:14:00,412 ERROR DB connection timeout after 3000ms host=10.0.2.60:5432
+2026-12-01 10:14:07,984 INFO  order-service request ok path=/api/orders/1339 took=42ms
+2026-12-01 10:14:07,984 ERROR DB connection timeout after 3000ms host=10.0.5.48:5432
+2026-12-01 10:14:07,984 ERROR DB connection timeout after 3000ms host=10.0.7.164:5432
+2026-12-01 10:14:14,833 INFO  order-service request ok path=/api/orders/9056 took=19ms
+2026-12-01 10:14:14,833 ERROR DB connection timeout after 3000ms host=10.0.6.107:5432
+2026-12-01 10:14:21,710 INFO  order-service request ok path=/api/orders/9117 took=44ms
+2026-12-01 10:14:21,710 ERROR DB connection timeout after 3000ms host=10.0.6.66:5432
+2026-12-01 10:14:28,331 INFO  order-service request ok path=/api/orders/2899 took=59ms
+2026-12-01 10:14:28,331 ERROR NullPointerException at OrderMapper.map line 57
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:14:28,331 ERROR DB connection timeout after 3000ms host=10.0.4.134:5432
+2026-12-01 10:14:35,370 INFO  order-service request ok path=/api/orders/9167 took=88ms
+2026-12-01 10:14:35,370 ERROR DB connection timeout after 3000ms host=10.0.8.227:5432
+2026-12-01 10:14:35,370 ERROR DB connection timeout after 3000ms host=10.0.8.33:5432
+2026-12-01 10:14:42,029 INFO  order-service request ok path=/api/orders/4920 took=28ms
+2026-12-01 10:14:42,029 ERROR Payment declined for order 63476 user=d7665cda-fe04-4059-b985-fb6217dc8eff
+2026-12-01 10:14:42,029 ERROR DB connection timeout after 3000ms host=10.0.3.129:5432
+2026-12-01 10:14:49,955 INFO  order-service request ok path=/api/orders/5781 took=73ms
+2026-12-01 10:14:49,955 ERROR DB connection timeout after 3000ms host=10.0.9.39:5432
+2026-12-01 10:14:49,955 ERROR DB connection timeout after 3000ms host=10.0.7.50:5432
+2026-12-01 10:14:56,943 INFO  order-service request ok path=/api/orders/9327 took=25ms
+2026-12-01 10:14:56,943 ERROR DB connection timeout after 3000ms host=10.0.5.212:5432
+2026-12-01 10:14:56,943 ERROR DB connection timeout after 3000ms host=10.0.1.74:5432
+2026-12-01 10:14:56,943 ERROR DB connection timeout after 3000ms host=10.0.5.216:5432
+2026-12-01 10:15:03,601 INFO  order-service request ok path=/api/orders/9022 took=27ms
+2026-12-01 10:15:10,781 INFO  order-service request ok path=/api/orders/9903 took=56ms
+2026-12-01 10:15:17,714 INFO  order-service request ok path=/api/orders/4912 took=81ms
+2026-12-01 10:15:24,325 INFO  order-service request ok path=/api/orders/8749 took=56ms
+2026-12-01 10:15:31,155 INFO  order-service request ok path=/api/orders/9115 took=12ms
+2026-12-01 10:15:38,102 INFO  order-service request ok path=/api/orders/8213 took=20ms
+2026-12-01 10:15:45,419 INFO  order-service request ok path=/api/orders/3529 took=17ms
+2026-12-01 10:15:52,709 INFO  order-service request ok path=/api/orders/7512 took=18ms
+2026-12-01 10:15:59,389 INFO  order-service request ok path=/api/orders/6188 took=88ms
+2026-12-01 10:16:06,036 INFO  order-service request ok path=/api/orders/2121 took=38ms
+2026-12-01 10:16:13,764 INFO  order-service request ok path=/api/orders/2480 took=63ms
+2026-12-01 10:16:20,102 INFO  order-service request ok path=/api/orders/8269 took=29ms
+2026-12-01 10:16:27,815 INFO  order-service request ok path=/api/orders/1919 took=45ms
+2026-12-01 10:16:34,421 INFO  order-service request ok path=/api/orders/3950 took=29ms
+2026-12-01 10:16:41,699 INFO  order-service request ok path=/api/orders/4945 took=71ms
+2026-12-01 10:16:48,260 INFO  order-service request ok path=/api/orders/8529 took=40ms
+2026-12-01 10:16:55,294 INFO  order-service request ok path=/api/orders/9955 took=28ms
+2026-12-01 10:17:02,306 INFO  order-service request ok path=/api/orders/7951 took=40ms
+2026-12-01 10:17:09,873 INFO  order-service request ok path=/api/orders/8916 took=21ms
+2026-12-01 10:17:16,716 INFO  order-service request ok path=/api/orders/5837 took=10ms
+2026-12-01 10:17:23,579 INFO  order-service request ok path=/api/orders/1803 took=85ms
+2026-12-01 10:17:30,794 INFO  order-service request ok path=/api/orders/4770 took=85ms
+2026-12-01 10:17:37,256 INFO  order-service request ok path=/api/orders/3240 took=88ms
+2026-12-01 10:17:44,807 INFO  order-service request ok path=/api/orders/8222 took=12ms
+2026-12-01 10:17:51,302 INFO  order-service request ok path=/api/orders/6352 took=61ms
+2026-12-01 10:17:58,994 INFO  order-service request ok path=/api/orders/6994 took=75ms
+2026-12-01 10:18:05,935 INFO  order-service request ok path=/api/orders/8894 took=45ms
+2026-12-01 10:18:12,986 INFO  order-service request ok path=/api/orders/2233 took=26ms
+2026-12-01 10:18:19,690 INFO  order-service request ok path=/api/orders/7511 took=79ms
+2026-12-01 10:18:19,690 ERROR NullPointerException at OrderMapper.map line 57
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:18:26,126 INFO  order-service request ok path=/api/orders/8451 took=55ms
+2026-12-01 10:18:33,842 INFO  order-service request ok path=/api/orders/7086 took=21ms
+2026-12-01 10:18:40,965 INFO  order-service request ok path=/api/orders/6374 took=86ms
+2026-12-01 10:18:47,931 INFO  order-service request ok path=/api/orders/5951 took=60ms
+2026-12-01 10:18:54,504 INFO  order-service request ok path=/api/orders/2902 took=20ms
+2026-12-01 10:19:01,379 INFO  order-service request ok path=/api/orders/9850 took=61ms
+2026-12-01 10:19:08,670 INFO  order-service request ok path=/api/orders/2622 took=70ms
+2026-12-01 10:19:15,706 INFO  order-service request ok path=/api/orders/7070 took=35ms
+2026-12-01 10:19:22,101 INFO  order-service request ok path=/api/orders/7018 took=77ms
+2026-12-01 10:19:29,282 INFO  order-service request ok path=/api/orders/4109 took=23ms
+2026-12-01 10:19:36,217 INFO  order-service request ok path=/api/orders/1349 took=14ms
+2026-12-01 10:19:43,578 INFO  order-service request ok path=/api/orders/4362 took=16ms
+2026-12-01 10:19:50,832 INFO  order-service request ok path=/api/orders/4817 took=50ms
+2026-12-01 10:19:57,283 INFO  order-service request ok path=/api/orders/3370 took=24ms
+2026-12-01 10:20:04,887 INFO  order-service request ok path=/api/orders/1422 took=24ms
+2026-12-01 10:20:04,887 WARN  slow query took 1387ms
+2026-12-01 10:20:04,887 ERROR NullPointerException at OrderMapper.map line 48
+    at com.example.order.OrderMapper.map(OrderMapper.java:48)
+    at com.example.order.OrderService.create(OrderService.java:112)
+2026-12-01 10:20:11,053 INFO  order-service request ok path=/api/orders/3076 took=61ms
+2026-12-01 10:20:18,796 INFO  order-service request ok path=/api/orders/6931 took=73ms
+2026-12-01 10:20:25,629 INFO  order-service request ok path=/api/orders/1710 took=74ms
+2026-12-01 10:20:32,490 INFO  order-service request ok path=/api/orders/7580 took=62ms
+2026-12-01 10:20:39,075 INFO  order-service request ok path=/api/orders/2323 took=49ms
+2026-12-01 10:20:46,648 INFO  order-service request ok path=/api/orders/9984 took=49ms
+2026-12-01 10:20:53,517 INFO  order-service request ok path=/api/orders/8048 took=20ms
+2026-12-01 10:21:00,898 INFO  order-service request ok path=/api/orders/4522 took=63ms
+2026-12-01 10:21:07,464 INFO  order-service request ok path=/api/orders/7532 took=61ms
+2026-12-01 10:21:14,261 INFO  order-service request ok path=/api/orders/7132 took=27ms
+2026-12-01 10:21:21,087 INFO  order-service request ok path=/api/orders/2527 took=63ms
+2026-12-01 10:21:28,569 INFO  order-service request ok path=/api/orders/1982 took=83ms
+2026-12-01 10:21:35,420 INFO  order-service request ok path=/api/orders/6793 took=62ms
+2026-12-01 10:21:42,614 INFO  order-service request ok path=/api/orders/6119 took=53ms
+2026-12-01 10:21:49,493 INFO  order-service request ok path=/api/orders/4674 took=21ms
+2026-12-01 10:21:56,285 INFO  order-service request ok path=/api/orders/4705 took=62ms
+2026-12-01 10:22:03,628 INFO  order-service request ok path=/api/orders/1430 took=85ms
+2026-12-01 10:22:10,184 INFO  order-service request ok path=/api/orders/5477 took=47ms
+2026-12-01 10:22:17,146 INFO  order-service request ok path=/api/orders/7566 took=16ms
+2026-12-01 10:22:24,764 INFO  order-service request ok path=/api/orders/9691 took=35ms
+2026-12-01 10:22:31,319 INFO  order-service request ok path=/api/orders/6314 took=80ms
+2026-12-01 10:22:38,772 INFO  order-service request ok path=/api/orders/1815 took=18ms
+2026-12-01 10:22:45,452 INFO  order-service request ok path=/api/orders/7785 took=42ms
+2026-12-01 10:22:52,113 INFO  order-service request ok path=/api/orders/5640 took=83ms
+2026-12-01 10:22:59,404 INFO  order-service request ok path=/api/orders/1897 took=8ms
+2026-12-01 10:23:06,782 INFO  order-service request ok path=/api/orders/5186 took=45ms
+2026-12-01 10:23:06,782 ERROR Payment declined for order 66446 user=88575117-6155-4667-a112-507c2cfa55b0
+2026-12-01 10:23:13,512 INFO  order-service request ok path=/api/orders/6802 took=17ms
+2026-12-01 10:23:20,470 INFO  order-service request ok path=/api/orders/2275 took=48ms
+2026-12-01 10:23:27,427 INFO  order-service request ok path=/api/orders/5743 took=22ms
+2026-12-01 10:23:34,970 INFO  order-service request ok path=/api/orders/8538 took=54ms
+2026-12-01 10:23:41,603 INFO  order-service request ok path=/api/orders/7560 took=75ms
+2026-12-01 10:23:48,226 INFO  order-service request ok path=/api/orders/6456 took=29ms
+2026-12-01 10:23:55,198 INFO  order-service request ok path=/api/orders/6724 took=52ms
+2026-12-01 10:24:02,241 INFO  order-service request ok path=/api/orders/2684 took=26ms
+2026-12-01 10:24:09,777 INFO  order-service request ok path=/api/orders/2234 took=30ms
+2026-12-01 10:24:16,577 INFO  order-service request ok path=/api/orders/8354 took=80ms
+2026-12-01 10:24:23,994 INFO  order-service request ok path=/api/orders/6179 took=27ms
+2026-12-01 10:24:30,815 INFO  order-service request ok path=/api/orders/5500 took=83ms
+2026-12-01 10:24:37,462 INFO  order-service request ok path=/api/orders/1616 took=15ms
+2026-12-01 10:24:44,875 INFO  order-service request ok path=/api/orders/2479 took=86ms
+2026-12-01 10:24:51,977 INFO  order-service request ok path=/api/orders/1672 took=65ms
+2026-12-01 10:24:58,619 INFO  order-service request ok path=/api/orders/8792 took=72ms
+2026-12-01 10:25:05,920 INFO  order-service request ok path=/api/orders/6626 took=18ms
+2026-12-01 10:25:12,448 INFO  order-service request ok path=/api/orders/8199 took=75ms
+2026-12-01 10:25:19,289 INFO  order-service request ok path=/api/orders/7347 took=60ms
+2026-12-01 10:25:26,646 INFO  order-service request ok path=/api/orders/6482 took=16ms
+2026-12-01 10:25:33,258 INFO  order-service request ok path=/api/orders/3463 took=50ms
+2026-12-01 10:25:40,317 INFO  order-service request ok path=/api/orders/7421 took=24ms
+2026-12-01 10:25:47,385 INFO  order-service request ok path=/api/orders/6381 took=24ms
+2026-12-01 10:25:54,701 INFO  order-service request ok path=/api/orders/9624 took=19ms
+2026-12-01 10:26:01,371 INFO  order-service request ok path=/api/orders/6060 took=31ms
+2026-12-01 10:26:08,196 INFO  order-service request ok path=/api/orders/4711 took=25ms
+2026-12-01 10:26:15,519 INFO  order-service request ok path=/api/orders/9843 took=75ms
+2026-12-01 10:26:15,519 WARN  slow query took 1589ms
+2026-12-01 10:26:22,611 INFO  order-service request ok path=/api/orders/7172 took=27ms
+2026-12-01 10:26:29,828 INFO  order-service request ok path=/api/orders/3712 took=64ms
+2026-12-01 10:26:29,828 WARN  slow query took 1646ms
+2026-12-01 10:26:36,454 INFO  order-service request ok path=/api/orders/5668 took=65ms
+2026-12-01 10:26:43,803 INFO  order-service request ok path=/api/orders/8684 took=32ms
+2026-12-01 10:26:50,472 INFO  order-service request ok path=/api/orders/5616 took=56ms
+2026-12-01 10:26:57,204 INFO  order-service request ok path=/api/orders/3267 took=40ms
+2026-12-01 10:27:04,956 INFO  order-service request ok path=/api/orders/2680 took=74ms
+2026-12-01 10:27:11,279 INFO  order-service request ok path=/api/orders/8361 took=73ms
+2026-12-01 10:27:18,227 INFO  order-service request ok path=/api/orders/8391 took=52ms
+2026-12-01 10:27:25,382 INFO  order-service request ok path=/api/orders/4862 took=57ms
+2026-12-01 10:27:32,953 INFO  order-service request ok path=/api/orders/2623 took=50ms
+2026-12-01 10:27:39,849 INFO  order-service request ok path=/api/orders/8740 took=25ms
+2026-12-01 10:27:46,927 INFO  order-service request ok path=/api/orders/2298 took=10ms
+2026-12-01 10:27:53,744 INFO  order-service request ok path=/api/orders/9647 took=62ms
+2026-12-01 10:28:00,048 INFO  order-service request ok path=/api/orders/4906 took=61ms
+2026-12-01 10:28:07,856 INFO  order-service request ok path=/api/orders/9189 took=84ms
+2026-12-01 10:28:14,735 INFO  order-service request ok path=/api/orders/3352 took=45ms
+2026-12-01 10:28:21,426 INFO  order-service request ok path=/api/orders/4068 took=18ms
+2026-12-01 10:28:28,557 INFO  order-service request ok path=/api/orders/9312 took=72ms
+2026-12-01 10:28:35,650 INFO  order-service request ok path=/api/orders/7338 took=55ms
+2026-12-01 10:28:35,650 ERROR Payment declined for order 18855 user=a837fe68-bba2-45ca-bdba-6da85844f9fc
+2026-12-01 10:28:42,790 INFO  order-service request ok path=/api/orders/6447 took=25ms
+2026-12-01 10:28:42,790 WARN  slow query took 2018ms
+2026-12-01 10:28:49,850 INFO  order-service request ok path=/api/orders/8612 took=69ms
+2026-12-01 10:28:56,794 INFO  order-service request ok path=/api/orders/8498 took=12ms
+2026-12-01 10:29:03,042 INFO  order-service request ok path=/api/orders/6170 took=47ms
+2026-12-01 10:29:10,259 INFO  order-service request ok path=/api/orders/1599 took=90ms
+2026-12-01 10:29:17,886 INFO  order-service request ok path=/api/orders/6438 took=42ms
+2026-12-01 10:29:24,761 INFO  order-service request ok path=/api/orders/8204 took=57ms
+2026-12-01 10:29:31,376 INFO  order-service request ok path=/api/orders/9507 took=42ms
+2026-12-01 10:29:38,616 INFO  order-service request ok path=/api/orders/3956 took=77ms
+2026-12-01 10:29:45,302 INFO  order-service request ok path=/api/orders/6021 took=65ms
+2026-12-01 10:29:52,359 INFO  order-service request ok path=/api/orders/8325 took=13ms
+2026-12-01 10:29:59,445 INFO  order-service request ok path=/api/orders/5498 took=89ms
