@@ -58,12 +58,14 @@ def find_spikes(per_minute: Counter, span_minutes: int | None = None) -> list[Sp
     if span_minutes is None:
         first, last = min(per_minute), max(per_minute)
         span_minutes = int((last - first).total_seconds() // 60) + 1
+    # 발생한 분만 세면 빈 시간대를 놓치므로 분모는 전체 관측 범위(빈 분 포함)다. 범위가 0이어도 0으로 나누지 않는다.
     mean = sum(per_minute.values()) / max(span_minutes, 1)
     threshold = max(MIN_SPIKE_COUNT, SPIKE_FACTOR * mean)
     hot = sorted(m for m, c in per_minute.items() if c >= threshold)
     spikes: list[Spike] = []
     for m in hot:
         c = per_minute[m]
+        # 기준을 넘긴 분이 연속할 때만 같은 급증으로 합친다. 사이에 한 분이라도 비면 새 구간이다.
         if spikes and m - spikes[-1].end == timedelta(minutes=1):
             s = spikes[-1]
             s.end, s.total, s.peak = m, s.total + c, max(s.peak, c)
@@ -87,12 +89,14 @@ def summarize(records: list[Record], skipped_lines: int = 0,
             p = groups[key] = Pattern(template=key, example=r.message)
         p.count += 1
         p.levels[r.level] += 1
+        # 시각이 없는 JSON 레코드도 패턴의 발생 건수와 대표 예시에는 포함된다. 시간 범위와 분당 급증 계산에서만 제외한다.
         if r.ts is not None:
             if p.first is None or r.ts < p.first:
                 p.first = r.ts
             if p.last is None or r.ts > p.last:
                 p.last = r.ts
             p.per_minute[_minute(r.ts)] += 1
+    # 건수가 같으면 템플릿 정렬로 출력 순서를 고정한다. 최종 상위 N개 제한과 전체 고유 패턴 수는 별개다.
     ordered = sorted(groups.values(), key=lambda p: (-p.count, p.template))
     stamps = [r.ts for r in records if r.ts is not None]
     span = None

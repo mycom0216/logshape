@@ -21,6 +21,7 @@ def normalize(message: str) -> str:
     out = message
     for pattern, token in _RULES:
         out = pattern.sub(token, out)
+    # 가변 값을 가린 뒤 연속 공백을 한 칸으로 통일한다. 길이 제한은 원문 보존과 별개이며 집계 키에도 적용된다.
     out = _WS.sub(" ", out).strip()
     if len(out) > MAX_LEN:
         out = out[: MAX_LEN - 1] + "…"

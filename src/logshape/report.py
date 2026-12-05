@@ -15,6 +15,7 @@ def _hm(ts: datetime | None) -> str:
     return ts.strftime("%Y-%m-%d %H:%M") if ts else "-"
 
 
+# Counter와 datetime을 일반 JSON 값으로 바꾼다. ISO 시각이나 null을 쓰므로 출력 소비자가 Python 객체를 알 필요가 없다.
 def _pattern_dict(p: Pattern) -> dict:
     return {
         "template": p.template,
@@ -45,6 +46,7 @@ def render_json(s: Summary) -> str:
     return json.dumps(to_dict(s), ensure_ascii=False, indent=2)
 
 
+# 로그 원문 속 세로줄이 표를 가르거나 백틱이 인라인 코드 블록을 닫지 않도록 출력에서만 치환한다.
 def _esc(text: str) -> str:
     return text.replace("|", "\\|").replace("`", "'")
 

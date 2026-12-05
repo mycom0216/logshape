@@ -35,6 +35,7 @@ def normalize_level(raw: object) -> str | None:
 
 def parse_ts(value: object) -> datetime | None:
     """ISO 문자열 또는 epoch(초/밀리초)를 UTC aware datetime으로. 타임존 없으면 UTC로 간주."""
+    # bool은 int의 하위 타입이므로 먼저 거른다. true를 epoch 1초로 잘못 해석하지 않는다.
     if isinstance(value, bool):
         return None
     if isinstance(value, (int, float)):
@@ -49,6 +50,7 @@ def parse_ts(value: object) -> datetime | None:
     if s.endswith("Z"):
         s = s[:-1] + "+00:00"
     s = s.replace(" ", "T", 1)
+    # 입력 레코드마다 소수 초 자릿수가 달라도 같은 정밀도로 파싱한다. 6자리 미만은 오른쪽을 0으로 채운다.
     s = _FRAC.sub(lambda m: (m.group(1) + "000000")[:7], s, count=1)
     s = _TZ_NOCOLON.sub(r"\1:\2", s) if re.search(r"T.*[+-]\d{4}$", s) else s
     try:
@@ -72,6 +74,7 @@ def _parse_json(line: str) -> Record | None:
         return None
     if not isinstance(obj, dict):
         return None
+    # 같은 의미의 키가 여러 이름으로 들어올 수 있다. 첫 번째로 존재하는 키를 선택하고 필수 값의 타입을 검사한다.
     level = normalize_level(_first(obj, ("level", "severity", "lvl", "levelname")))
     msg = _first(obj, ("msg", "message", "event"))
     if level is None or not isinstance(msg, str):
@@ -86,6 +89,7 @@ def parse_line(line: str) -> Record | None:
     line = line.strip()
     if not line:
         return None
+    # 입력이 JSON 객체처럼 시작하면 JSON 파서에게만 맡긴다. 이 경로의 시각은 없어도 되지만 텍스트 경로는 해석 가능한 시각이 필요하다.
     if line.startswith("{"):
         return _parse_json(line)
     m = _TEXT.match(line)
