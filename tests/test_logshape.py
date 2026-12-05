@@ -108,6 +108,7 @@ class TestCluster(unittest.TestCase):
         self.assertEqual(len(spikes), 1)
         self.assertEqual((spikes[0].peak, spikes[0].total), (12, 21))
 
+    # 특정 패턴이 나타난 구간만 분모로 삼으면 항상 바쁜 패턴처럼 보인다. 전체 로그 시간대를 기준으로 순간 집중을 구분한다.
     def test_burst_only_pattern_is_spike_against_whole_log_span(self):
         # 패턴이 6분 동안만 분당 8건 나왔다. 자기 구간만 보면 평탄하지만 60분 로그 전체로 보면 급증이다.
         from collections import Counter
