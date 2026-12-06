@@ -17,6 +17,8 @@ _RULES: list[tuple[re.Pattern, str]] = [
 _WS = re.compile(r"\s+")
 
 
+# 메시지의 가변값을 정규화하면 형식이 같은 로그를 하나의 그룹으로 비교할 수 있습니다.
+# 정규화를 너무 넓게 잡으면 서로 다른 에러까지 합쳐지므로 대표 사례와 오분류 사례를 함께 테스트하세요.
 def normalize(message: str) -> str:
     out = message
     for pattern, token in _RULES:
